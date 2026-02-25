@@ -1,0 +1,6 @@
+{
+  "watch": ["controllers", "routes", "services", "config", "index.js"],
+  "ignore": ["node_modules", "logs"],
+  "ext": "js json",
+  "legacyWatch": true
+}
